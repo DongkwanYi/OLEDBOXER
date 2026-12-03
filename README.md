@@ -1,9 +1,8 @@
-<img width="480" height="480" alt="KissesLoveGIF" src="https://github.com/user-attachments/assets/04f2dfa9-7284-412f-8a3d-f379a144f403" />
+<img width="270" height="480" alt="CatFlyingGIF" src="https://github.com/user-attachments/assets/bec06969-7417-462e-b3be-5ad00d4a275a" />
 
-😖😖OLED EdgeTX V2.12.5 are uploaded!😖😖
+😖😖OLED EdgeTX V2.12.6 are uploaded!😖😖
 
-😖😖OLED EdgeTX V2.12.5 are uploaded!😖😖
-
+😖😖OLED EdgeTX V2.12.6 are uploaded!😖😖
 
 helpful videos :
 
